@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Professional portfolio showcasing my projects, skills, and contact information." />
+    <title>My Portfolio | Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <nav role="navigation" aria-label="Navegación principal">
+            <h1>Portfolio</h1>
+            <ul>
+                <li><a href="#about-me">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h2>Hi, I'm <span class="gradient-text">Soufiane</span></h2>
+            <p class="hero-description">Full Stack Web Developer passionate about creating exceptional digital experiences</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="button primary">View Projects</a>
+                <a href="#contact" class="button secondary">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about-me">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>
+                    I am a web developer experienced in creating modern and responsive applications. 
+                    I am passionate about writing clean code and creating intuitive user experiences.
+                </p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <i class="fas fa-code"></i>
+                        <span>5+ Projects</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-clock"></i>
+                        <span>2+ Years Experience</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-users"></i>
+                        <span>10+ Happy Clients</span>
+                    </div>
+                </div>
+            </div>
+            <figure class="about-image">
+                <img src="images/profile.png" alt="Soufiane - Desarrollador Web" loading="lazy" />
+            </figure>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>Featured Projects</h2>
+        <div class="projects-grid">
+            <article class="project-card">
+                <div class="project-image">
+                    <img src="images/project1.png" alt="Project 1 Screenshot" loading="lazy" />
+                </div>
+                <div class="project-content">
+                    <h3>Project 1</h3>
+                    <p>A modern web application built with React and Node.js, focused on user experience.</p>
+                    <div class="project-tags">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="button">View Demo</a>
+                        <a href="#" class="button secondary">Code <i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-image">
+                    <img src="images/project2.png" alt="Project 2 Screenshot" loading="lazy" />
+                </div>
+                <div class="project-content">
+                    <h3>Project 2</h3>
+                    <p>An e-commerce application with advanced features and responsive design.</p>
+                    <div class="project-tags">
+                        <span>Vue.js</span>
+                        <span>Firebase</span>
+                        <span>Tailwind</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="button">View Demo</a>
+                        <a href="#" class="button secondary">Code <i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fas fa-code"></i>
+                <h3>Frontend</h3>
+                <ul>
+                    <li>HTML5 & CSS3</li>
+                    <li>JavaScript (ES6+)</li>
+                    <li>React & Vue.js</li>
+                    <li>Responsive Design</li>
+                </ul>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-server"></i>
+                <h3>Backend</h3>
+                <ul>
+                    <li>Node.js</li>
+                    <li>Express</li>
+                    <li>MongoDB</li>
+                    <li>REST APIs</li>
+                </ul>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-tools"></i>
+                <h3>Tools</h3>
+                <ul>
+                    <li>Git & GitHub</li>
+                    <li>VS Code</li>
+                    <li>Webpack</li>
+                    <li>DevTools</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Let's Work Together</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Contact Me</h3>
+                <p>I'm available for freelance and collaborations. Let's talk about your project!</p>
+                <div class="contact-links">
+                    <a href="mailto:soufiane@email.com"><i class="fas fa-envelope"></i> Soufiane@email.com</a>
+                    <a href="https://linkedin.com/in/soufian3raki" target="_blank" rel="noopener">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                    <a href="https://github.com/soufian3raki" target="_blank" rel="noopener">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                </div>
+            </div>
+            <form class="contact-form" action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Soufiane" />
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="soufiane@email.com" />
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="How can I help you?"></textarea>
+                </div>
+
+                <button type="submit" class="button">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Soufiane. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://github.com/soufian3raki" target="_blank" rel="noopener" title="GitHub Profile">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/in/soufian3raki" target="_blank" rel="noopener" title="LinkedIn Profile">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://twitter.com/soufian3raki" target="_blank" rel="noopener" title="Twitter Profile">
+                    <i class="fab fa-twitter"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
